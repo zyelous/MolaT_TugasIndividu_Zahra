@@ -1,16 +1,35 @@
-# myapp
+# Adopt a Friend
 
-A new Flutter project.
+Adopt a Friend adalah aplikasi mobile sederhana berbasis Flutter yang dibuat untuk membantu pengguna dalam mencari dan mengadopsi hewan peliharaan.  
+Di dalam aplikasi ini, pengguna bisa melihat berbagai jenis hewan seperti kucing, anjing, kelinci, dan burung, lalu memilih hewan mana yang ingin diadopsi.
 
-## Getting Started
+Aplikasi ini dibuat sebagai tugas individu mata kuliah Pemrograman Mobile Lanjut.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## Fitur Aplikasi
+1. **Splash Screen**  
+   Tampilan awal sebelum masuk ke aplikasi.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+2. **Login dan Signup**  
+   Halaman untuk masuk dan mendaftar akun pengguna.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+3. **Dashboard**  
+   Menampilkan daftar hewan yang dapat diadopsi, lengkap dengan kategori dan tombol *Adopt*.
+
+4. **Pencarian dan Filter**  
+   Pengguna dapat mencari hewan berdasarkan kategori seperti Cats, Dogs, Rabbits, dan Birds.
+
+5. **Profile Screen**  
+   Berisi data pengguna, menu pengaturan, dan tombol logout.
+
+---
+
+## Teknologi yang Digunakan
+- Flutter (framework)
+- Dart (bahasa pemrograman)
+- Material Design (untuk tampilan)
+
+---
+
+
